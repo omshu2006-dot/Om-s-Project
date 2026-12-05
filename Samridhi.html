@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samridhi - Smart Farmer Assistance</title>
+
+    <!-- Google Fonts: Nunito Sans for easy reading + Sora for distinctive headings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700;800&family=Playwrite+AU+SA+Guides:wght@400&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Samridhi.css">
+    
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+    <div class="logo">🌱 SAM<span>RIDHI</span></div>
+
+    <nav class="main-nav">
+
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#dashboard" class="nav-link">Dashboard</a>
+        <a href="#organic-startup" class="nav-link">🌿 Organic Marketplace</a>
+
+        <!-- FARM SERVICES -->
+        <details class="nav-dropdown">
+            <summary>Farm Services <span class="dropdown-arrow">▾</span></summary>
+            <div class="dropdown-menu">
+                <a href="#assistant">Smart Farmer Assistant</a>
+                <a href="#market">Crop Marketplace</a>
+                <a href="#services">Cooperative Services</a>
+                <a href="#rental">Equipment Rental</a>
+                <a href="#employment">Employment Opportunities</a>
+                <a href="#districts">Districts & Nearby Farms</a>
+            </div>
+        </details>
+
+        <!-- FARM MANAGEMENT -->
+        <details class="nav-dropdown">
+            <summary>Farm Management <span class="dropdown-arrow">▾</span></summary>
+            <div class="dropdown-menu">
+                <a href="#calculator">Crop Profit Calculator</a>
+                <a href="#expenses">Farm Expense Tracker</a>
+                <a href="#budget">Farming Budget Planner</a>
+                <a href="#calendar">Smart Crop Calendar</a>
+                <a href="#mandi">Mandi Price Comparison</a>
+                <a href="#transport">Crop Transportation</a>
+                <a href="#processing">Food Processing Hub</a>
+            </div>
+        </details>
+
+        <!-- GOVERNMENT & FINANCIAL SUPPORT -->
+        <details class="nav-dropdown">
+            <summary>Government & Support <span class="dropdown-arrow">▾</span></summary>
+            <div class="dropdown-menu">
+                <a href="#schemes">Government Schemes</a>
+                <a href="#loan">Kisan Loan & Financial Support</a>
+                <a href="#insurance">Crop Insurance</a>
+                <a href="#emergency">Emergency Help Centre</a>
+            </div>
+        </details>
+
+        <!-- COMMUNITY -->
+        <details class="nav-dropdown">
+            <summary>Community <span class="dropdown-arrow">▾</span></summary>
+            <div class="dropdown-menu">
+                <a href="#community">Farmer Community Forum</a>
+                <a href="#women">Women Empowerment</a>
+            </div>
+        </details>
+
+        <!-- LEARNING & FARM KNOWLEDGE -->
+        <details class="nav-dropdown">
+            <summary>Learning <span class="dropdown-arrow">▾</span></summary>
+            <div class="dropdown-menu">
+                <a href="#learning">Farmer Learning Academy</a>
+                <a href="#disease">Crop Disease & Pest Help</a>
+                <a href="#soil">Soil Health Assistant</a>
+                <a href="#water">Water Management Planner</a>
+                <a href="#weather">Weather-Based Alerts</a>
+                <a href="#organic">Organic Farming Guide</a>
+            </div>
+        </details>
+
+        <a href="#join" class="nav-link join-nav">Join Us</a>
+
+        <button class="language-button" onclick="changeLanguage()">हिन्दी / English</button>
+
+    </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1 id="heroTitle">Empowering Farmers, Building a <span>Better Future</span></h1>
+
+        <p id="heroDescription">
+            Samridhi is a smart farmer assistance platform designed to help
+            farmers sell crops, find resources, access knowledge, discover
+            opportunities and grow together.
+        </p>
+
+        <a href="#assistant">
+            <button class="gold-button" id="heroButton">Explore Samridhi</button>
+        </a>
+    </div>
+</section>
+
+<!-- ================= DASHBOARD ================= -->
+
+<section id="dashboard">
+    <div class="section-heading">
+        <h2>Samridhi Dashboard</h2>
+        <p>A quick overview of the platform</p>
+    </div>
+
+    <div class="stats">
+        <div class="stat-box">
+            <h3 id="farmerCount">0</h3>
+            <p>Registered Farmers</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 id="cropCount">0</h3>
+            <p>Crop Listings</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 id="expenseCount">₹0</h3>
+            <p>Total Tracked Expenses</p>
+        </div>
+
+        <div class="stat-box">
+            <h3 id="transportCount">0</h3>
+            <p>Transport Requests</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= SMART FARMER ASSISTANT ================= -->
+
+<section class="light-section" id="assistant">
+    <div class="section-heading">
+        <h2>🤖 Smart Farmer Assistant</h2>
+        <p>Your digital helper for everyday farming needs</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🌾</div>
+            <h3>National Market Integration</h3>
+            <p>List your agricultural products and connect with potential buyers.</p>
+            <a href="#market"><button>Sell Crops</button></a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🚜</div>
+            <h3>Rent Machinery</h3>
+            <p>Find machinery and equipment rental opportunities.</p>
+            <a href="#rental"><button>Find Machinery</button></a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧪</div>
+            <h3>Buy Farm Supplies</h3>
+            <p>Explore seeds, fertilizers and other farming supplies.</p>
+            <a href="#services"><button>Explore Supplies</button></a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">👨‍🌾</div>
+            <h3>Find Employment</h3>
+            <p>Discover agricultural employment and skill development opportunities.</p>
+            <a href="#employment"><button>Find Work</button></a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📚</div>
+            <h3>Farmer Training</h3>
+            <p>Learn modern farming techniques and improve your knowledge.</p>
+            <a href="#services"><button>Learn More</button></a>
+        </div>
+
+    </div>
+
+    <!-- Typed assistant -->
+    <div class="content-box" style="margin-top:30px;">
+        <h3>💬 Ask Samridhi</h3>
+        <p class="small-text">Type a simple farming question.</p>
+
+        <input type="text" id="farmerQuestion" placeholder="Example: How can I improve soil health?">
+
+        <button onclick="askAssistant()">Ask Question</button>
+
+        <button onclick="startVoice()">🎤 Ask by Voice</button>
+
+        <div class="result" id="assistantAnswer">
+            Your answer will appear here.
+        </div>
+
+        <p class="small-text">
+            Voice input depends on browser support and microphone permission.
+        </p>
+    </div>
+</section>
+
+<!-- ================= MARKETPLACE ================= -->
+
+<section id="market">
+    <div class="section-heading">
+        <h2>🌾 Farmer Marketplace</h2>
+        <p>Discover and list agricultural products</p>
+    </div>
+
+    <div class="content-box">
+        <h3>Available Crop Listings</h3>
+
+        <div class="form-grid">
+            <input type="text" id="cropSearch" placeholder="Search crop or district">
+            <select id="districtFilter">
+                <option value="">All Districts</option>
+                <option>Patna</option>
+                <option>Gaya</option>
+                <option>Muzaffarpur</option>
+                <option>Darbhanga</option>
+                <option>Bhagalpur</option>
+            </select>
+        </div>
+
+        <button onclick="searchCrops()">Search Crops</button>
+        <button onclick="showCrops()">Show All</button>
+
+        <div id="cropListings"></div>
+
+        <hr style="margin:25px 0;">
+
+        <h3>Add Your Crop</h3>
+
+        <div class="form-grid">
+            <input type="text" id="cropName" placeholder="Crop name">
+            <input type="text" id="cropFarmer" placeholder="Farmer name">
+            <input type="text" id="cropDistrict" placeholder="District">
+            <input type="number" id="cropQuantity" placeholder="Quantity in kg">
+            <input type="number" id="cropPrice" placeholder="Price per kg in ₹">
+        </div>
+
+        <button onclick="addCrop()">Add Crop Listing</button>
+    </div>
+</section>
+
+<!-- ================= PROFIT CALCULATOR ================= -->
+
+<section class="light-section" id="calculator">
+    <div class="section-heading">
+        <h2>💰 Crop Profit Calculator</h2>
+        <p>Estimate your farming profit before selling</p>
+    </div>
+
+    <div class="content-box">
+        <div class="form-grid">
+            <input type="number" id="productionQuantity" placeholder="Total quantity produced (kg)">
+            <input type="number" id="sellingPrice" placeholder="Selling price per kg (₹)">
+            <input type="number" id="productionCost" placeholder="Total production cost (₹)">
+        </div>
+
+        <button onclick="calculateProfit()">Calculate Profit</button>
+
+        <div class="result" id="profitResult">Your profit calculation will appear here.</div>
+    </div>
+</section>
+
+<!-- ================= COOPERATIVE SERVICES ================= -->
+
+<section id="services">
+    <div class="section-heading">
+        <h2>🤝 Cooperative Support Services</h2>
+        <p>Grow stronger by working together</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🌱</div>
+            <h3>Discounted Farm Supplies</h3>
+            <p>Explore opportunities for affordable seeds, fertilizers and tools.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🚜</div>
+            <h3>Machinery Sharing</h3>
+            <p>Share farming equipment and reduce individual costs.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🏬</div>
+            <h3>Storage Support</h3>
+            <p>Learn about storage and post-harvest management opportunities.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎓</div>
+            <h3>Farmer Training</h3>
+            <p>Improve your skills through agricultural learning opportunities.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📦</div>
+            <h3>Collective Marketing</h3>
+            <p>Farmers can work together to market their produce.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🏦</div>
+            <h3>Financial Guidance</h3>
+            <p>Explore financial awareness and government support resources.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= EQUIPMENT RENTAL ================= -->
+
+<section class="light-section" id="rental">
+    <div class="section-heading">
+        <h2>🚜 Equipment Rental Enquiry</h2>
+        <p>Submit your machinery requirement</p>
+    </div>
+
+    <div class="content-box">
+        <div class="form-grid">
+            <input type="text" id="rentalName" placeholder="Your name">
+            <input type="text" id="rentalDistrict" placeholder="Your district">
+
+            <select id="equipmentType">
+                <option value="">Select equipment</option>
+                <option>Tractor</option>
+                <option>Harvester</option>
+                <option>Seed Drill</option>
+                <option>Water Pump</option>
+                <option>Rotavator</option>
+            </select>
+
+            <input type="text" id="rentalDate" placeholder="Required date">
+        </div>
+
+        <button onclick="addRental()">Submit Rental Enquiry</button>
+
+        <div id="rentalList"></div>
+    </div>
+</section>
+
+<!-- ================= EMPLOYMENT ================= -->
+
+<section id="employment">
+    <div class="section-heading">
+        <h2>👨‍🌾 Local Employment Opportunities</h2>
+        <p>Discover possible work and skill-building pathways</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">🌱</div>
+            <h3>Farm Worker</h3>
+            <p>Explore seasonal and local agricultural work opportunities.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🥬</div>
+            <h3>Food Processing</h3>
+            <p>Learn about opportunities in food processing and packaging.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🚜</div>
+            <h3>Machine Operator</h3>
+            <p>Develop skills in agricultural machinery operation.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📦</div>
+            <h3>Supply and Distribution</h3>
+            <p>Explore work in agricultural supply and distribution.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= DISTRICT EXPLORER ================= -->
+
+<section class="light-section" id="districts">
+    <div class="section-heading">
+        <h2>📍 Bihar District Explorer</h2>
+        <p>Explore the districts supported in this demonstration</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Patna</h3>
+            <p>Explore farming and agricultural opportunities in Patna.</p>
+        </div>
+
+        <div class="card">
+            <h3>Gaya</h3>
+            <p>Discover agricultural activities and local resources in Gaya.</p>
+        </div>
+
+        <div class="card">
+            <h3>Muzaffarpur</h3>
+            <p>Explore crop production and agricultural opportunities.</p>
+        </div>
+
+        <div class="card">
+            <h3>Darbhanga</h3>
+            <p>Learn about farming and rural development opportunities.</p>
+        </div>
+
+        <div class="card">
+            <h3>Bhagalpur</h3>
+            <p>Explore local agricultural activities and resources.</p>
+        </div>
+    </div>
+
+    <div class="content-box" style="margin-top:25px;">
+        <h3>Find Nearby Farms and Agricultural Markets</h3>
+        <p class="small-text">
+            Use your device's location to open a nearby-place search.
+            Location permission may be required.
+        </p>
+
+        <button onclick="findNearby()">Find Nearby Resources</button>
+
+        <div class="result" id="locationResult">
+            Your location search result will appear here.
+        </div>
+    </div>
+</section>
+
+<!-- ================= CROP DISEASE HELP ================= -->
+
+<section id="disease">
+    <div class="section-heading">
+        <h2>🩺 Crop Disease and Pest Help</h2>
+        <p>Understand common crop problems and possible next steps</p>
+    </div>
+
+    <div class="content-box">
+        <div class="form-grid">
+            <select id="diseaseCrop">
+                <option value="">Select crop</option>
+                <option>Wheat</option>
+                <option>Rice</option>
+                <option>Maize</option>
+                <option>Tomato</option>
+                <option>Potato</option>
+            </select>
+
+            <select id="diseaseSymptom">
+                <option value="">Select symptom</option>
+                <option>Yellow leaves</option>
+                <option>Brown spots</option>
+                <option>Insects on leaves</option>
+                <option>Wilting plants</option>
+                <option>Slow growth</option>
+            </select>
+        </div>
+
+        <button onclick="checkDisease()">Get Guidance</button>
+
+        <div class="result" id="diseaseResult">
+            General crop guidance will appear here.
+        </div>
+
+        <p class="notice">
+            This is educational guidance, not an agricultural diagnosis.
+            For serious crop damage, contact a Krishi Vigyan Kendra (KVK)
+            or a qualified agricultural expert.
+        </p>
+    </div>
+</section>
+
+<!-- ================= GOVERNMENT SCHEMES ================= -->
+
+<section class="light-section" id="schemes">
+    <div class="section-heading">
+        <h2>🏛️ Government Schemes Information Centre</h2>
+        <p>Explore useful official agricultural schemes and resources</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">💵</div>
+            <h3>PM-KISAN</h3>
+            <p>Visit the official portal for scheme information and services.</p>
+            <a class="scheme-link" href="https://pmkisan.gov.in/" target="_blank" rel="noopener">Official Website ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🌧️</div>
+            <h3>PM Fasal Bima Yojana</h3>
+            <p>Explore crop insurance information and scheme services.</p>
+            <a class="scheme-link" href="https://pmfby.gov.in/" target="_blank" rel="noopener">Official Website ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🏦</div>
+            <h3>Kisan Credit Card</h3>
+            <p>Explore information about agricultural credit support.</p>
+            <a class="scheme-link" href="https://www.myscheme.gov.in/schemes/kcc" target="_blank" rel="noopener">Scheme Details ↗</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧪</div>
+            <h3>Soil Health Card</h3>
+            <p>Explore soil testing and soil health information.</p>
+            <a class="scheme-link" href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener">Official Website ↗</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= EXPENSE TRACKER ================= -->
+
+<section id="expenses">
+    <div class="section-heading">
+        <h2>📊 Farm Expense Tracker</h2>
+        <p>Keep track of your farming expenses</p>
+    </div>
+
+    <div class="content-box">
+        <div class="form-grid">
+            <select id="expenseCategory">
+                <option value="">Select category</option>
+                <option>Seeds</option>
+                <option>Fertilizers</option>
+                <option>Labour</option>
+                <option>Irrigation</option>
+                <option>Machinery</option>
+                <option>Transportation</option>
+                <option>Other</option>
+            </select>
+
+            <input type="number" id="expenseAmount" placeholder="Amount in ₹">
+        </div>
+
+        <button onclick="addExpense()">Add Expense</button>
+
+        <div class="result" id="expenseTotal">Total expenses: ₹0</div>
+
+        <div id="expenseList"></div>
+    </div>
+</section>
+
+<!-- ================= WOMEN EMPOWERMENT ================= -->
+
+<section class="light-section" id="women">
+    <div class="section-heading">
+        <h2>👩 Women Empowerment and Self-Help Groups</h2>
+        <p>Supporting women's participation in rural development</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">🧵</div>
+            <h3>Handicrafts</h3>
+            <p>Explore handmade products and craft-based opportunities.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🥫</div>
+            <h3>Food Processing</h3>
+            <p>Explore opportunities in pickles, jams, flour and packaged foods.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎓</div>
+            <h3>Skill Development</h3>
+            <p>Encourage learning, training and entrepreneurship.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🤝</div>
+            <h3>Group Marketing</h3>
+            <p>Help women work together to promote their products.</p>
+        </div>
+    </div>
+
+    <div class="content-box" style="margin-top:25px;">
+        <h3>Register Your Interest</h3>
+
+        <input type="text" id="womenName" placeholder="Your name">
+        <input type="text" id="womenSkill" placeholder="Your skill or interest">
+        <input type="text" id="womenDistrict" placeholder="Your district">
+
+        <button onclick="addWomenMember()">Register Interest</button>
+
+        <div id="womenList"></div>
+    </div>
+</section>
+
+<!-- ================= COMMUNITY FORUM ================= -->
+
+<section id="community">
+    <div class="section-heading">
+        <h2>🌍 Farmer Community Forum</h2>
+        <p>Share ideas, experiences and questions with other farmers</p>
+    </div>
+
+    <div class="content-box">
+        <input type="text" id="forumName" placeholder="Your name">
+        <input type="text" id="forumTopic" placeholder="Discussion topic">
+        <textarea id="forumMessage" placeholder="Write your message"></textarea>
+
+        <button onclick="addForumPost()">Publish Post</button>
+
+        <div id="forumPosts"></div>
+    </div>
+</section>
+
+<!-- ================= SMART CROP CALENDAR ================= -->
+
+<section class="light-section" id="calendar">
+    <div class="section-heading">
+        <h2>📅 Smart Crop Calendar</h2>
+        <p>Plan farming activities and keep track of important dates</p>
+    </div>
+
+    <div class="content-box">
+        <div class="form-grid">
+            <select id="calendarCrop">
+                <option value="">Select crop</option>
+                <option>Wheat</option>
+                <option>Rice</option>
+                <option>Maize</option>
+                <option>Potato</option>
+                <option>Tomato</option>
+                <option>Other</option>
+            </select>
+
+            <select id="calendarActivity">
+                <option value="">Select activity</option>
+                <option>Land Preparation</option>
+                <option>Sowing</option>
+                <option>Irrigation</option>
+                <option>Fertilizer Application</option>
+                <option>Pest Monitoring</option>
+                <option>Harvesting</option>
+            </select>
+
+            <input type="date" id="calendarDate">
+        </div>
+
+        <button onclick="addCalendarTask()">Add Calendar Activity</button>
+
+        <div id="calendarList"></div>
+    </div>
+</section>
+
+<!-- ================= MANDI PRICE COMPARISON ================= -->
+
+<section id="mandi">
+    <div class="section-heading">
+        <h2>📈 Mandi Price Comparison</h2>
+        <p>Compare example crop prices across selected districts</p>
+    </div>
+
+    <div class="content-box">
+        <div class="form-grid">
+            <select id="mandiCrop">
+                <option value="Wheat">Wheat</option>
+                <option value="Rice">Rice</option>
+                <option value="Maize">Maize</option>
+            </select>
+
+            <select id="mandiDistrict">
+                <option value="All">All Districts</option>
+                <option value="Patna">Patna</option>
+                <option value="Gaya">Gaya</option>
+                <option value="Muzaffarpur">Muzaffarpur</option>
+            </select>
+        </div>
+
+        <button onclick="compareMandi()">Compare Prices</button>
+
+        <div class="result" id="mandiResult">
+            Select a crop and district to see example prices.
+        </div>
+
+        <p class="notice">
+            These are illustrative demonstration prices, not current mandi rates.
+            Verify real prices through official mandi sources before making a sale.
+        </p>
+    </div>
+</section>
+
+<!-- ================= TRANSPORT SHARING ================= -->
+
+<section class="light-section" id="transport">
+    <div class="section-heading">
+        <h2>🚚 Crop Transportation Sharing</h2>
+        <p>Help farmers coordinate transport requirements and share journeys</p>
+    </div>
+
+    <div class="content-box">
+        <div class="form-grid">
+            <input type="text" id="transportName" placeholder="Farmer name">
+            <input type="text" id="transportPickup" placeholder="Pickup location">
+            <input type="text" id="transportDestination" placeholder="Destination">
+            <input type="text" id="transportCrop" placeholder="Crop name">
+            <input type="number" id="transportQuantity" placeholder="Quantity in kg">
+        </div>
+
+        <button onclick="addTransport()">Post Transport Requirement</button>
+
+        <div id="transportList"></div>
+    </div>
+</section>
+
+<!-- ================= FOOD PROCESSING HUB ================= -->
+
+<section id="processing">
+    <div class="section-heading">
+        <h2>🥫 Post-Harvest Food Processing Hub</h2>
+        <p>Explore ways to add value to agricultural products</p>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">🍅</div>
+            <h3>Tomato Processing</h3>
+            <p>Tomatoes can be processed into puree, sauce and ketchup.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🥭</div>
+            <h3>Mango Processing</h3>
+            <p>Mangoes can be used for pulp, juice, pickles and dried products.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🌾</div>
+            <h3>Wheat Processing</h3>
+            <p>Wheat can be processed into flour and other food products.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🥔</div>
+            <h3>Potato Processing</h3>
+            <p>Potatoes can be processed into chips, flakes and other products.</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= SAMRIDHI FINANCIAL SUPPORT CENTRE ================= -->
+<section class="light-section" id="loan">
+    <div class="section-heading">
+        <h2>🏦 Kisan Loan & Financial Support Centre</h2>
+        <p>Understand agricultural credit options before visiting a bank</p>
+    </div>
+    <div class="content-box">
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="emoji">💳</div>
+                <h3>Kisan Credit Card (KCC)</h3>
+                <p>Explore short-term agricultural credit information for eligible farmers.</p>
+                <a class="scheme-link" href="https://www.myscheme.gov.in/schemes/kcc" target="_blank" rel="noopener">Check official scheme details ↗</a>
+            </div>
+            <div class="feature-card">
+                <div class="emoji">🌾</div>
+                <h3>Crop Loan</h3>
+                <p>Ask a bank about seasonal credit for eligible cultivation expenses.</p>
+                <p>Loan terms, interest and approval are decided by the lending bank.</p>
+            </div>
+            <div class="feature-card">
+                <div class="emoji">🚜</div>
+                <h3>Farm Equipment Loan</h3>
+                <p>Ask participating banks about finance for eligible machinery and equipment.</p>
+            </div>
+        </div>
+        <h3 style="margin-top:28px;">Loan planning assistant</h3>
+        <p class="small-text">Enter approximate details to prepare a discussion checklist. This is not a credit score, eligibility decision or loan approval.</p>
+        <div class="form-grid">
+            <input type="text" id="loanCrop" placeholder="Crop you plan to grow">
+            <select id="loanPurpose">
+                <option value="">Select purpose</option>
+                <option>Seeds and fertilizers</option><option>Labour and cultivation</option>
+                <option>Irrigation</option><option>Farm machinery</option><option>Storage</option>
+            </select>
+            <input type="number" id="loanAmount" placeholder="Approximate amount needed (₹)" min="1">
+            <select id="loanLand">
+                <option value="">Select land situation</option>
+                <option>Own cultivated land</option><option>Leased / tenant farming</option>
+                <option>Sharecropper</option><option>Other</option>
+            </select>
+        </div>
+        <button onclick="prepareLoanChecklist()">Prepare My Bank Checklist</button>
+        <div class="result" id="loanResult">Your bank discussion checklist will appear here.</div>
+        <div class="feature-note">Never share OTP, ATM PIN, UPI PIN or internet-banking password on this website. Do not pay an unknown agent promising guaranteed loan approval. Submit applications only through a bank or verified official channel.</div>
+        <h3 style="margin-top:20px;">Documents a bank may ask for</h3>
+        <p class="small-text">Requirements vary by bank, loan product and applicant. Ask the bank for its exact list.</p>
+        <div class="pill">Identity / address proof</div><div class="pill">Land or cultivation records, if applicable</div><div class="pill">Bank account details</div><div class="pill">Photograph</div><div class="pill">Crop / loan purpose details</div>
+    </div>
+</section>
+
+<!-- ================= CROP INSURANCE ================= -->
+<section id="insurance">
+    <div class="section-heading">
+        <h2>🛡️ Crop Insurance Assistance</h2>
+        <p>Learn how to explore insurance and report crop-loss concerns</p>
+    </div>
+    <div class="content-box">
+        <div class="feature-grid">
+            <div class="feature-card"><h3>🌧️ Weather-related risks</h3><p>Learn about notified risks and coverage conditions for your crop and area.</p></div>
+            <div class="feature-card"><h3>📋 Keep records</h3><p>Keep policy details, application receipts, crop details and dated photographs of damage where appropriate.</p></div>
+            <div class="feature-card"><h3>☎️ Ask promptly</h3><p>Follow the insurer's and scheme's official instructions and reporting deadlines.</p></div>
+        </div>
+        <div class="form-grid" style="margin-top:20px;">
+            <select id="insuranceCrop"><option value="">Select crop</option><option>Rice</option><option>Wheat</option><option>Maize</option><option>Potato</option><option>Other</option></select>
+            <select id="insuranceProblem"><option value="">Select concern</option><option>Flood / waterlogging</option><option>Drought</option><option>Hailstorm / storm</option><option>Pest or disease damage</option><option>Other crop loss</option></select>
+        </div>
+        <button onclick="showInsuranceSteps()">Show Claim Preparation Steps</button>
+        <div class="result" id="insuranceResult">Choose your crop and concern to see general next steps.</div>
+        <p class="feature-note">Coverage is not automatic for every event or crop. Check current notified crops, areas, deadlines and claim rules on the official portal or with your insurer.</p>
+        <a class="scheme-link" href="https://pmfby.gov.in/" target="_blank" rel="noopener">Visit PM Fasal Bima Yojana official portal ↗</a>
+    </div>
+</section>
+
+<!-- ================= FARM BUDGET PLANNER ================= -->
+<section class="light-section" id="budget">
+    <div class="section-heading">
+        <h2>🧮 Smart Farming Budget Planner</h2>
+        <p>Estimate the cost of one crop cycle</p>
+    </div>
+    <div class="content-box">
+        <div class="form-grid">
+            <input type="number" id="budgetSeeds" placeholder="Seeds cost (₹)" min="0">
+            <input type="number" id="budgetFertilizer" placeholder="Fertilizer cost (₹)" min="0">
+            <input type="number" id="budgetLabour" placeholder="Labour cost (₹)" min="0">
+            <input type="number" id="budgetWater" placeholder="Irrigation / water cost (₹)" min="0">
+            <input type="number" id="budgetOther" placeholder="Other costs (₹)" min="0">
+            <input type="number" id="budgetExpected" placeholder="Expected sale income (₹)" min="0">
+        </div>
+        <button onclick="calculateFarmBudget()">Calculate My Budget</button>
+        <div class="result" id="budgetResult">Your estimated cultivation budget will appear here.</div>
+    </div>
+</section>
+
+<!-- ================= SOIL HEALTH ASSISTANT ================= -->
+<section id="soil">
+    <div class="section-heading">
+        <h2>🧪 Soil Health Assistant</h2>
+        <p>Understand soil information and the value of soil testing</p>
+    </div>
+    <div class="content-box">
+        <div class="form-grid">
+            <select id="soilType"><option value="">Choose soil type</option><option>Alluvial soil</option><option>Clay soil</option><option>Sandy soil</option><option>Loamy soil</option><option>Not sure</option></select>
+            <select id="soilConcern"><option value="">Choose your concern</option><option>Low soil fertility</option><option>Water drains too quickly</option><option>Waterlogging</option><option>Unknown soil condition</option></select>
+        </div>
+        <button onclick="soilAdvice()">Get Soil Guidance</button>
+        <div class="result" id="soilResult">Your general soil guidance will appear here.</div>
+        <a class="scheme-link" href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener">Soil Health Card official portal ↗</a>
+        <p class="feature-note">Do not apply fertilizer based only on this general guide. Use a soil test and local agricultural recommendations for exact nutrient quantities.</p>
+    </div>
+</section>
+
+<!-- ================= WATER CALCULATOR ================= -->
+<section class="light-section" id="water">
+    <div class="section-heading">
+        <h2>💧 Water Management Planner</h2>
+        <p>Estimate water volume for a simple irrigation calculation</p>
+    </div>
+    <div class="content-box">
+        <div class="form-grid">
+            <input type="number" id="waterArea" placeholder="Field area in square metres" min="1">
+            <input type="number" id="waterDepth" placeholder="Planned water depth in mm" min="1">
+        </div>
+        <button onclick="calculateWater()">Estimate Water Volume</button>
+        <div class="result" id="waterResult">Your water estimate will appear here.</div>
+        <p class="small-text">Calculation: area (m²) × water depth (mm) gives litres. This is a basic volume estimate, not a crop-specific irrigation recommendation.</p>
+    </div>
+</section>
+
+<!-- ================= WEATHER ALERTS ================= -->
+<section id="weather">
+    <div class="section-heading">
+        <h2>🌦️ Weather-Based Farming Alerts</h2>
+        <p>Use a local forecast before important farm activities</p>
+    </div>
+    <div class="content-box">
+        <div class="form-grid">
+            <input type="text" id="weatherDistrict" placeholder="Enter your city or district">
+            <select id="weatherActivity"><option value="">What are you planning?</option><option>Irrigation</option><option>Spraying</option><option>Harvesting</option><option>Sowing</option></select>
+        </div>
+        <button onclick="weatherGuidance()">Get Planning Reminder</button>
+        <div class="result" id="weatherResult">A weather-aware planning reminder will appear here.</div>
+        <a class="scheme-link" href="https://mausam.imd.gov.in/" target="_blank" rel="noopener">Check India Meteorological Department forecast ↗</a>
+        <p class="feature-note">This demo does not fetch live weather. Check the official forecast for your exact location before acting.</p>
+    </div>
+</section>
+
+<!-- ================= ORGANIC FARMING GUIDE ================= -->
+<section class="light-section" id="organic">
+    <div class="section-heading">
+        <h2>🌿 Organic Farming & Extra Income Guide</h2>
+        <p>Explore practical ways to add value to farm resources</p>
+    </div>
+    <div class="feature-grid">
+        <div class="feature-card"><div class="emoji">♻️</div><h3>Composting</h3><p>Learn how suitable crop residues and organic waste can be composted safely.</p></div>
+        <div class="feature-card"><div class="emoji">🪱</div><h3>Vermicomposting</h3><p>Explore earthworm-based composting and local training opportunities.</p></div>
+        <div class="feature-card"><div class="emoji">🥫</div><h3>Value-added products</h3><p>Explore processing, grading, packaging and local market research before investing.</p></div>
+    </div>
+    <div class="content-box" style="margin-top:22px;">
+        <label class="form-label" for="organicInterest">Choose a topic</label>
+        <select id="organicInterest"><option>Composting</option><option>Vermicomposting</option><option>Food processing</option><option>Organic certification</option></select>
+        <button onclick="organicGuide()">Show Learning Steps</button>
+        <div class="result" id="organicResult">Choose a topic to see introductory steps.</div>
+    </div>
+</section>
+
+<!-- ================= ORGANIC STARTUP & MARKETPLACE ================= -->
+<section id="organic-startup">
+    <div class="section-heading">
+        <h2>🌱 Organic Startup & Farmer Marketplace</h2>
+        <p>Turn natural farm resources into an additional source of income. Register your organic products and connect directly with buyers.</p>
+    </div>
+
+    <div class="content-box">
+        <h3 style="color:var(--green); margin-bottom:8px;">🧑‍🌾 Register Your Organic Product</h3>
+        <p style="color:#647067; font-size:13px; line-height:1.7; margin-bottom:18px;">Farmers can list compost, vermicompost, farmyard manure and other organic products for sale. Add correct details so interested customers can contact you.</p>
+
+        <div class="form-grid">
+            <div>
+                <label class="form-label" for="organicFarmerName">Farmer Name *</label>
+                <input type="text" id="organicFarmerName" placeholder="Enter your name">
+            </div>
+            <div>
+                <label class="form-label" for="organicProductName">Product Name *</label>
+                <input type="text" id="organicProductName" placeholder="e.g. Natural Vermicompost">
+            </div>
+            <div>
+                <label class="form-label" for="organicProductType">Product Category *</label>
+                <select id="organicProductType">
+                    <option value="">Select product category</option>
+                    <option>Vermicompost</option>
+                    <option>Farmyard Manure</option>
+                    <option>Organic Compost</option>
+                    <option>Neem Cake</option>
+                    <option>Organic Liquid Fertilizer</option>
+                    <option>Other Organic Product</option>
+                </select>
+            </div>
+            <div>
+                <label class="form-label" for="organicFarmerVillage">Village / Town *</label>
+                <input type="text" id="organicFarmerVillage" placeholder="Enter village or town">
+            </div>
+            <div>
+                <label class="form-label" for="organicFarmerDistrict">District / State *</label>
+                <input type="text" id="organicFarmerDistrict" placeholder="Enter district and state">
+            </div>
+            <div>
+                <label class="form-label" for="organicProductQuantity">Available Quantity (kg) *</label>
+                <input type="number" id="organicProductQuantity" min="1" placeholder="e.g. 100">
+            </div>
+            <div>
+                <label class="form-label" for="organicProductPrice">Price per kg (₹) *</label>
+                <input type="number" id="organicProductPrice" min="1" placeholder="e.g. 8">
+            </div>
+            <div>
+                <label class="form-label" for="organicFarmerPhone">Mobile Number *</label>
+                <input type="tel" id="organicFarmerPhone" maxlength="10" placeholder="10-digit mobile number">
+            </div>
+        </div>
+        <label class="form-label" for="organicProductDescription">Product Description</label>
+        <textarea id="organicProductDescription" placeholder="Describe your product, preparation method, packaging or delivery details (optional)"></textarea>
+        <button type="button" onclick="registerOrganicProduct()">＋ Register & List My Product</button>
+        <div class="result" id="organicStartupMessage" style="display:none;"></div>
+    </div>
+
+    <div style="max-width:1100px; margin:35px auto 0;">
+        <div class="section-heading">
+            <h2>🛒 Organic Products Available for Sale</h2>
+            <p>Explore products registered by farmers and contact them directly.</p>
+        </div>
+        <div class="stats" style="margin-bottom:22px;">
+            <div class="stat-box"><h3 id="organicProductCount">0</h3><p>Products Listed</p></div>
+            <div class="stat-box"><h3 id="organicFarmerCount">0</h3><p>Farmers Participating</p></div>
+            <div class="stat-box"><h3 id="organicQuantityCount">0 kg</h3><p>Total Quantity Listed</p></div>
+        </div>
+        <div id="organicProductListings" class="cards">
+            <div class="item">No organic products have been listed yet. Be the first farmer to register a product!</div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= EMERGENCY HELP ================= -->
+<section id="emergency">
+    <div class="section-heading">
+        <h2>🆘 Emergency Farmer Help Centre</h2>
+        <p>Useful official contacts and information sources</p>
+    </div>
+    <div class="content-box">
+        <div class="feature-grid">
+            <div class="feature-card"><h3>📞 Kisan Call Centre</h3><p>For agriculture-related queries, call <b>1800-180-1551</b> (check current availability and language support).</p></div>
+            <div class="feature-card"><h3>🌧️ Weather and disaster</h3><p>Follow district administration and IMD advisories during severe weather.</p><a class="scheme-link" href="https://mausam.imd.gov.in/" target="_blank" rel="noopener">IMD official website ↗</a></div>
+            <div class="feature-card"><h3>🏛️ Government services</h3><p>Use verified government portals and your local agriculture office for scheme or complaint assistance.</p><a class="scheme-link" href="https://www.myscheme.gov.in/" target="_blank" rel="noopener">myScheme portal ↗</a></div>
+        </div>
+        <p class="feature-note">For immediate danger to life or safety, contact local emergency services. Samridhi is an information project, not an emergency response service.</p>
+    </div>
+</section>
+
+<!-- ================= FARMER LEARNING ACADEMY ================= -->
+<section class="light-section" id="learning">
+    <div class="section-heading">
+        <h2>🎓 Learn & Earn Farming Academy</h2>
+        <p>Learn farming basics and test your knowledge</p>
+    </div>
+    <div class="content-box">
+        <h3>Quick Farming Quiz</h3>
+        <p id="quizQuestion" style="margin:12px 0;">Why is soil testing useful?</p>
+        <label class="quiz-option"><input type="radio" name="farmQuiz" value="a"> It helps understand soil nutrients and pH</label>
+        <label class="quiz-option"><input type="radio" name="farmQuiz" value="b"> It guarantees a higher market price</label>
+        <label class="quiz-option"><input type="radio" name="farmQuiz" value="c"> It replaces irrigation</label>
+        <button onclick="checkFarmQuiz()">Check Answer</button>
+        <button onclick="nextFarmQuiz()">Next Question</button>
+        <div class="result" id="quizResult">Choose an answer and check your knowledge.</div>
+        <p class="small-text">This is a learning quiz. Samridhi does not issue accredited certificates.</p>
+    </div>
+</section>
+
+
+<!-- ================= REGISTRATION ================= -->
+
+<section class="light-section" id="join">
+    <div class="section-heading">
+        <h2>🌱 Join Samridhi</h2>
+        <p>Become a part of a growing farmer-support community</p>
+    </div>
+
+    <div class="content-box">
+        <div class="form-grid">
+            <input type="text" id="joinName" placeholder="Full name">
+            <input type="number" id="joinAge" placeholder="Age">
+            <input type="tel" id="joinPhone" placeholder="Mobile number">
+            <input type="text" id="joinDistrict" placeholder="District">
+        </div>
+
+        <select id="joinRole">
+            <option value="">Select your role</option>
+            <option>Farmer</option>
+            <option>Student</option>
+            <option>Entrepreneur</option>
+            <option>Self-Help Group Member</option>
+            <option>Other</option>
+        </select>
+
+        <button onclick="registerFarmer()">Register Now</button>
+
+        <div class="result" id="registrationResult">
+            Your registration status will appear here.
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+    <div class="logo">🌱 SAM<span>RIDHI</span></div>
+
+    <p>
+        Empowering Farmers. Supporting Communities. Building a Better Future.
+    </p>
+
+    <p style="margin-top:15px;">
+        A social-impact project for agricultural awareness and farmer support.
+    </p>
+
+    <p style="margin-top:15px;">
+        © 2026 Samridhi Smart Farmer Assistance Model
+    </p>
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+    // --------------------------------
+    // 2. LANGUAGE BUTTON
+    // --------------------------------
+
+    var hindiMode = false;
+
+    function changeLanguage() {
+
+        if (hindiMode == false) {
+            document.getElementById("heroTitle").innerHTML =
+                "किसानों को सशक्त बनाएं, बेहतर भविष्य बनाएं";
+
+            document.getElementById("heroDescription").innerHTML =
+                "समृद्धि किसानों को फसल बेचने, संसाधन खोजने और खेती से जुड़ी जानकारी प्राप्त करने में मदद करने वाला मंच है।";
+
+            document.getElementById("heroButton").innerHTML =
+                "समृद्धि देखें";
+
+            hindiMode = true;
+        } else {
+            document.getElementById("heroTitle").innerHTML =
+                "Empowering Farmers, Building a <span>Better Future</span>";
+
+            document.getElementById("heroDescription").innerHTML =
+                "Samridhi is a smart farmer assistance platform designed to help farmers sell crops, find resources, access knowledge, discover opportunities and grow together.";
+
+            document.getElementById("heroButton").innerHTML =
+                "Explore Samridhi";
+
+            hindiMode = false;
+        }
+    }
+
+   </script>
+
+</body>
+</html>
